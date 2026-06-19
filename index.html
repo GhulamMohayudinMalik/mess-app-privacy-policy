@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - FMMS (Faculty Mess Management System)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-hover: #4338CA;
+      --background-light: #F8FAFC;
+      --text-light: #1E293B;
+      --text-muted-light: #64748B;
+      --card-bg-light: #FFFFFF;
+      --border-light: #E2E8F0;
+      
+      --background-dark: #0F172A;
+      --text-dark: #F8FAFC;
+      --text-muted-dark: #94A3B8;
+      --card-bg-dark: #1E293B;
+      --border-dark: #334155;
+
+      --success: #10B981;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Light Theme (Default) */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--background-light);
+      color: var(--text-light);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      transition: var(--transition);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo-container {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+      color: white;
+      border-radius: 16px;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3);
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      margin: 0 0 8px 0;
+      color: var(--text-light);
+      letter-spacing: -0.025em;
+    }
+
+    .last-updated {
+      font-size: 0.875rem;
+      color: var(--text-muted-light);
+      font-weight: 500;
+    }
+
+    .card {
+      background-color: var(--card-bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.025);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 32px;
+      margin-bottom: 16px;
+      color: var(--text-light);
+      border-bottom: 2px solid var(--border-light);
+      padding-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    p, li {
+      color: var(--text-muted-light);
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0 0 16px 0;
+    }
+
+    ul {
+      margin: 0 0 20px 0;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight-box {
+      background-color: #EEF2FF;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p {
+      color: var(--primary-hover);
+      font-weight: 500;
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.875rem;
+      color: var(--text-muted-light);
+    }
+
+    /* Dark Theme Support */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: var(--background-dark);
+        color: var(--text-dark);
+      }
+
+      h1 {
+        color: var(--text-dark);
+      }
+
+      .last-updated {
+        color: var(--text-muted-dark);
+      }
+
+      .card {
+        background-color: var(--card-bg-dark);
+        border-color: var(--border-dark);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+      }
+
+      h2 {
+        color: var(--text-dark);
+        border-bottom-color: var(--border-dark);
+      }
+
+      p, li {
+        color: var(--text-muted-dark);
+      }
+
+      .highlight-box {
+        background-color: rgba(79, 70, 229, 0.15);
+        border-left-color: var(--primary);
+      }
+
+      .highlight-box p {
+        color: #A5B4FC;
+      }
+
+      footer {
+        border-top-color: var(--border-dark);
+        color: var(--text-muted-dark);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo-container">F</div>
+      <h1>Privacy Policy</h1>
+      <div class="last-updated">Last Updated: June 19, 2026</div>
+    </header>
+
+    <main class="card">
+      <h2>1. Introduction</h2>
+      <p>Welcome to the <strong>FMMS (Faculty Mess Management System)</strong> application ("App"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy policy or our practices regarding your personal information, please contact us.</p>
+      <p>This Privacy Policy applies to all information collected through our App, related services, sales, marketing, or events.</p>
+
+      <h2>2. Information We Collect</h2>
+      <p>We collect personal information that you voluntarily provide to us when you register on the App, fill out the Mess Opening Form, or otherwise contact us. The personal information we collect includes:</p>
+      <ul>
+        <li><strong>Personal Identifiers:</strong> Full Name, National Identity Card (CNIC) number, and user profile photos.</li>
+        <li><strong>Contact Information:</strong> Email address and mobile phone number.</li>
+        <li><strong>Institutional Details:</strong> Academic/administrative department, job designation, and hostel allotment status (including room number and allotment date/letter number if applicable).</li>
+        <li><strong>Financial Information:</strong> Mess advance details, current account balance, and payment transaction history.</li>
+        <li><strong>App Interaction Data:</strong> Meal reservation details (dates, meal types, and dining options like Dine-In or Takeaway), and attendance/consumption records.</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p><strong>Note:</strong> We do not collect or process sensitive biometric data or card-based payment details directly. Transactions are recorded for ledger accounting purposes in managing mess dues.</p>
+      </div>
+
+      <h2>3. How We Use Your Information</h2>
+      <p>We use the information we collect or receive to facilitate account creation, billing, and operational logistics for the mess system. Specifically, we use your data for:</p>
+      <ul>
+        <li><strong>Service Delivery:</strong> To verify your identity, manage account permissions, and process meal reservations (Breakfast, Lunch, and Dinner) within reservation windows.</li>
+        <li><strong>Billing and Accounting:</strong> To track mess advance payments, apply surcharge rates (e.g., 30% surcharge for non-resident categories), manage monthly dues, and record transaction ledgers.</li>
+        <li><strong>Notification Broadcasts:</strong> To send alert reminders regarding reservation deadlines, low wallet balance, and menu updates.</li>
+        <li><strong>Administrative Reports:</strong> To generate aggregate statistics (e.g., meals served, daily attendance patterns, and revenue reports) to aid the mess staff in food preparation and resource planning.</li>
+      </ul>
+
+      <h2>4. Data Storage and Security</h2>
+      <p>We store your data using secure cloud database solutions (powered by Supabase) equipped with strict Row Level Security (RLS) policies. This ensures that only authorized administrators and you (the account owner) can access your personal data.</p>
+      <p>We implement a variety of technical and organizational security measures designed to maintain the safety of your personal information. However, please remember that no transmission over the internet or database storage system can be guaranteed 100% secure.</p>
+
+      <h2>5. Sharing of Your Information</h2>
+      <p>We only share information with your consent, to comply with laws, to provide you with services, to protect your rights, or to fulfill business obligations. Your information is <strong>never sold</strong> or shared with third-party advertising networks. It is only accessible to:</p>
+      <ul>
+        <li><strong>System Administrators:</strong> To manage accounts, audit ledger transactions, and update the menu.</li>
+        <li><strong>Mess Clerks:</strong> To record dining attendance and verify active reservations.</li>
+      </ul>
+
+      <h2>6. Cookies and Local Storage</h2>
+      <p>The App uses secure device storage mechanisms (such as Expo SecureStore) to securely store authentication tokens on your mobile device. This keeps you logged in and ensures secure communication with the backend servers. We do not use tracking cookies for marketing or profiling purposes.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>Our App is designed for faculty members, staff, and institutional residents. We do not knowingly solicit data from or market to children under 13 years of age. If we learn that personal information from users less than 13 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records.</p>
+
+      <h2>8. Your Privacy Rights</h2>
+      <p>Depending on your location and institutional rules, you have the right to request access to the personal information we collect from you, change that information, or request deletion. To update your profile information, you can use the profile editing features within the App. For complete account deletion, please contact your institutional mess administrator.</p>
+
+      <h2>9. Updates to This Policy</h2>
+      <p>We may update this privacy policy from time to time. The updated version will be indicated by an updated "Last Updated" date and the updated version will be effective as soon as it is accessible. We encourage you to review this privacy policy frequently to be informed of how we are protecting your information.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have questions or comments about this policy, or request changes to your data, you can contact the FMMS development and administration team via your institutional mess office.</p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 FMMS. All rights reserved.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
